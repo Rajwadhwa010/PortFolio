@@ -1,0 +1,140 @@
+RAJ WADHWA 
+LinkedIn: https://www.linkedin.com/in/raj-wadhwa 
+            
+                   Email: wadhwaraj51@gmail.com 
+GitHub:   https://www.github.com/Rajwadhwa010 
+ 
+ 
+      
+ 
+     Mobile: +91-8770355886 
+SKILLS 
+• 
+Frameworks: React, Node.js, Express.js, Tailwind CSS, Bootstrap, Redux, NextJS 
+• 
+Languages: Java, JavaScript, C++, C, HTML/CSS 
+• 
+Tools/Platforms: MySQL, MongoDB, Git, Github 
+• 
+Soft Skills: Problem-Solving, Adaptability, Attention to Detail, Innovative Thinking, Quick Learner 
+PROJECTS 
+• Inventory Management System| GitHub 
+                                                                            Jan 2025 – Feb 2025 
+o Designed and developed a full-stack inventory management system using the MERN stack to streamline 
+product tracking, stock monitoring, and supplier management for retail and warehouse environments. 
+o Architected core modules including product management, stock control, sales tracking, and automated low-
+stock alerts to improve operational efficiency. 
+o Built real-time inventory update logic that dynamically adjusts stock levels upon sales transactions, minimizing 
+manual errors and stock discrepancies. 
+o Implemented structured MongoDB schema to ensure optimized data storage, faster query execution, and 
+scalable system performance. 
+o Tech Used: React.js, Node.js, Express.js, MongoDB, JWT. 
+• QuizArena – Real Time Quiz Competition Platform | GitHub  
+ 
+ 
+          Mar 2025 – May 2025 
+o Developed QuizArena, a scalable real-time quiz platform that allows users to register, authenticate, create 
+quizzes, and participate in live competitive quiz sessions with a smooth and intuitive user experience. 
+o Designed and implemented secure user authentication and session management workflows, ensuring 
+controlled access, data integrity, and reliable handling of user accounts across the platform. 
+o Engineered real-time multiplayer quiz functionality with live join codes, synchronized question delivery, score 
+calculation, and dynamic leaderboards to significantly enhance user engagement and interaction. 
+o Optimized quiz flow and user interaction handling by managing session states, timing constraints, and 
+validation checks to improve overall system reliability and performance. 
+o Tech Used: React, Tailwind CSS, Node.js, Express.js, MongoDB, Socket.io, JWT, Axios. 
+TRAINING 
+• Summer Training – DSA in C++ | Certificate 
+ 
+ 
+                                   Jun 2025 – Aug 2025   
+• Completed structured training in Data Structures and Algorithms (DSA) using C++, focusing on core concepts and 
+problem-solving skills. Gained hands-on experience in implementing data structures such as arrays, stacks, 
+queues, linked lists, and trees using pointers. Improved analytical thinking by solving problems and optimizing 
+solutions for better time and space complexity, while applying object-oriented programming (OOP) principles to 
+write efficient and reusable code. Developed a strong foundation in algorithm design and computational thinking, 
+enabling effective solutions to real-world programming challenges. 
+CERTIFICATES 
+• Java Programming | Neocolab | Certificate  
+ 
+ 
+ 
+              
+ 
+    May 2025 
+• Data Structures and Algorithms | Neocolab | Certificate  
+ 
+ 
+ 
+ 
+ 
+    Dec 2024 
+• Computer Networking | Coursera | Certificate 
+ 
+             
+     
+ 
+                 Dec 2024 
+• Web Development (25 Hours Live Course) | Rising Tech Pro | Certificate  
+ 
+ 
+                 Feb 2024 
+ ACHIEVEMENTS 
+o 
+Solved 150+ Data Structures and Algorithms problems on LeetCode and CodeChef  
+o 
+Strengthened problem-solving skills in arrays, recursion, and dynamic programming  
+o 
+Actively learning Data Structures, Web Development, and core Computer Science concepts 
+o 
+Consistently practicing coding problems to improve logical thinking and efficiency 
+EDUCATION 
+• 
+Lovely Professional University 
+ 
+ 
+ 
+ 
+ 
+ 
+                        Punjab, India 
+Bachelor of Technology in Computer Science and Engineering 
+         
+ 
+ 
+  Since August 2023 
+CGPA: 7.22 
+• 
+Saket Public School 
+ 
+                                         
+ 
+    
+        Madhya Pradesh, India 
+Intermediate 
+ 
+ 
+ 
+ 
+ 
+    
+             
+           Jun 2020 – May 2022 
+Percentage : 76.4% 
+• 
+Saket Public School                        
+ 
+ 
+ 
+ 
+ 
+        Madhya Pradesh, India 
+Matriculation 
+ 
+ 
+ 
+ 
+ 
+              
+ 
+            Jun 2019 – Apr 2020 
+Percentage: 88% 
