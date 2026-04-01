@@ -1,0 +1,47 @@
+﻿
+C:\PORTFOLIO\portfolio\src\components\Navbar.jsx
+  40:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  38 |     const savedTheme = localStorage.getItem('theme');
+  39 |     if (savedTheme === 'dark') {
+> 40 |       setIsDark(true);
+     |       ^^^^^^^^^ Avoid calling setState() directly within an effect
+  41 |       document.documentElement.classList.add('dark');
+  42 |     }
+  43 |   }, []);  react-hooks/set-state-in-effect
+
+C:\PORTFOLIO\portfolio\src\sections\About.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\PORTFOLIO\portfolio\src\sections\Achievements.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\PORTFOLIO\portfolio\src\sections\Certifications.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\PORTFOLIO\portfolio\src\sections\CodingProfiles.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\PORTFOLIO\portfolio\src\sections\Contact.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\PORTFOLIO\portfolio\src\sections\Education.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\PORTFOLIO\portfolio\src\sections\Hero.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\PORTFOLIO\portfolio\src\sections\Projects.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\PORTFOLIO\portfolio\src\sections\Skills.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+Γ£û 10 problems (10 errors, 0 warnings)
+

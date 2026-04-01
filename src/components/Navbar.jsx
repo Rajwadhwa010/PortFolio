@@ -3,7 +3,7 @@ import { Menu, X, Home, User, Code, Briefcase, Mail, Moon, Sun, GraduationCap } 
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = useState(() => localStorage.getItem('theme') === 'dark');
 
   const [activeSection, setActiveSection] = useState('home');
 
@@ -35,9 +35,7 @@ function Navbar() {
   }, []);
 
   useEffect(() => {
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme === 'dark') {
-      setIsDark(true);
+    if (isDark) {
       document.documentElement.classList.add('dark');
     }
   }, []);
